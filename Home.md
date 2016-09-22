@@ -1,3 +1,3 @@
 Welcome to the happyBaby wiki!
 
-테스트.
+하이용.
